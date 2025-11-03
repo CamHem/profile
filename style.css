@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  font-size: 15px;
+  line-height: normal;
+  background-image: url("images/backgound.jpg");
+}
+
+h1 {
+  color: #1A2A4F;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+h2 {
+  color: #1A2A4F;
+  font-size: 20px;
+}
+
+.profile_picture {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.moutains {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+a {
+  color: #F7A5A5;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #FF8F8F;
+  transition: 0.3s;
+}
+
+.btn {
+  background-color: #FFDBB6;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  padding: 15px 20px;
+  text-align: left;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn:hover {
+  background-color: #F9B487;
+  color: black;
+  transition: 0.2s;
+  }
+}
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+  text-align: left;
+  background-color: white;
+}
+
+header {
+  display: flex;
+}
+
+.left_content {
+  text-align: left;
+  margin: 20px 30px;
+
+}
+
+.right_content {
+  margin: 20px 30px;
+  width: 30%;
+}
+
+.card {
+  background-color: #FFF2EF;
+  padding: 10px 10px 10px 10px;
+  margin: 10px 10px;
+  border-radius: 10px;
+}
+
+.info {
+    display: flex;
+}
+
+.info_section {
+  background-color: #FFF2EF;
+  padding: 10px 10px 10px 10px;
+  margin: 10px 10px;
+  border-radius: 10px;
+  width: 100%;
+}
