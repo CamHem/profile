@@ -102,3 +102,24 @@ header {
   border-radius: 10px;
   width: 100%;
 }
+
+@media (max-width: 700px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
+
+@media (max-width: 250px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 150px;
+  }
+}
